@@ -44,6 +44,7 @@ flowchart LR
 - [Security considerations](docs/security.md)
 - [Production sizing](docs/production-sizing.md)
 - [Developer integration (customer apps)](docs/developer-integration.md)
+- [Customer-hosted inbox (moving off Cosmos DB)](docs/customer-hosted-inbox.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## Repository layout
